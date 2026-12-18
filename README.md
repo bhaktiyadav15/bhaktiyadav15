@@ -38,8 +38,8 @@
 
 | Project | Description | Key Stack |
 | :--- | :--- | :--- |
-| **[Unified Engineering Context Engine - Hybrid Vector &amp; Knowledge Graph RAG](https://github.com/bhaktiyadav15)** | Hybrid Vector & Knowledge Graph RAG system over multi-source engineering artifacts (Jira, GitHub, Confluence, Slack) with automated LLM-as-a-Judge benchmarking and a real-time Streamlit Trace Inspector. | `Python`, `LlamaIndex`, `Qdrant`, `Neo4j`, `Gemini`, `Docker Compose`, `pytest` |
-| **[Motor Insurance Pure Premium Pricing: Actuarial GLMs vs. Monotonic LightGBM](https://github.com/bhaktiyadav15)** | 5-stage actuarial modeling workflow across 678k policies comparing Poisson-Gamma / Tweedie GLMs against Monotonic LightGBM with leakage-free group splits, EUR 50k large-loss capping, and double-lift validation. | `Python`, `LightGBM`, `scikit-learn`, `Statsmodels`, `NumPy`, `pandas` |
+| **[Unified Engineering Context Engine - Hybrid Vector &amp; Knowledge Graph RAG]([https://github.com/bhaktiyadav15](https://github.com/bhaktiyadav15/rag-system))** | Hybrid Vector & Knowledge Graph RAG system over multi-source engineering artifacts (Jira, GitHub, Confluence, Slack) with automated LLM-as-a-Judge benchmarking and a real-time Streamlit Trace Inspector. | `Python`, `LlamaIndex`, `Qdrant`, `Neo4j`, `Gemini`, `Docker Compose`, `pytest` |
+| **[Motor Insurance Pure Premium Pricing: Actuarial GLMs vs. Monotonic LightGBM]([https://github.com/bhaktiyadav15](https://github.com/bhaktiyadav15/pricing))** | 5-stage actuarial modeling workflow across 678k policies comparing Poisson-Gamma / Tweedie GLMs against Monotonic LightGBM with leakage-free group splits, EUR 50k large-loss capping, and double-lift validation. | `Python`, `LightGBM`, `scikit-learn`, `Statsmodels`, `NumPy`, `pandas` |
 
 ---
 
